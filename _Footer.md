@@ -5,3 +5,6 @@ go mod tidy -- 引入依赖
 go mod edit -replace example.com/greetings=../greetings -- 引用本地目录替换依赖模块
 
 go支持返回多个结果
+
+map创建
+messages := make(map[string]string)
